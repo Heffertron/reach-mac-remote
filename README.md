@@ -29,8 +29,6 @@ I made it for myself. It's free, and it comes as it is. There's more about it, a
 
 ![Reach on an iPhone with the trackpad, the list of Mac apps, and an open iPhone Duo in landscape](docs/iphone.webp)
 
-The pictures show a made-up desktop.
-
 ### On iPhone Duo
 
 Reach follows the fold: half-folded, the Mac is on the upright half and the controls are on the flat one. The outer screen can also look like the lid of a Mac, with 21 to choose from, going back to 1992.
