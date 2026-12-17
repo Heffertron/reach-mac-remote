@@ -32,7 +32,7 @@ Reach follows the fold: half-folded, the Mac is on the upright half and the cont
 The lid shows in two ways, both on by default and both needing iOS 27.1:
 
 - **Folded like a laptop.** iOS only lets an app use both screens while a camera is running, so Reach runs a rear one at a low rate and throws every frame away.
-- **Closed.** Reach moves to the outer screen by itself, so this needs no camera. Like a closed laptop, it can't be used until it's opened: the video pauses and the phone can lock as usual. **Settings › iPhone Duo › Use Reach When Closed** shows Reach's controls there instead.
+- **Closed.** Reach moves to the outer screen by itself, so this needs no camera. A logo that lights up goes dark, and pulses while the phone is charging. Like a closed laptop, it can't be used until it's opened: the video pauses and the phone can lock as usual. **Settings › iPhone Duo › Use Reach When Closed** shows Reach's controls there instead.
 
 ## Setting up
 

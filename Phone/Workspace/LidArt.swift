@@ -3,7 +3,8 @@ import SwiftUI
 /// A Mac's lid as it looks from behind when it's open: the hinge is along the bottom.
 struct LidArt: View {
     let style: Preferences.LidStyle
-    var isLit = true
+    /// How brightly the logo shines, from 0 to 1, on the lids where it does.
+    var glow = 1.0
 
     var body: some View {
         GeometryReader { proxy in
@@ -20,7 +21,7 @@ struct LidArt: View {
     }
 
     private func logo(_ size: CGSize) -> some View {
-        LidLogo(style: style, height: size.height * style.logoHeight, isLit: isLit)
+        LidLogo(style: style, height: size.height * style.logoHeight, glow: glow)
             .rotationEffect(.degrees(style.logoIsUpsideDown ? 180 : 0))
     }
 
@@ -121,18 +122,19 @@ private struct RubberEdge: Shape {
 private struct LidLogo: View {
     let style: Preferences.LidStyle
     let height: CGFloat
-    let isLit: Bool
+    let glow: Double
 
     var body: some View {
         let mark = Image(systemName: "apple.logo").resizable().scaledToFit().frame(height: height)
         switch style.logo {
         case .lit:
             ZStack {
-                mark.foregroundStyle(.black.opacity(0.4))
+                // Gone by half brightness, or a dim logo would be the same grey as the lid and disappear.
+                mark.foregroundStyle(.black).opacity((style == .macBookWhite ? 0.08 : 0.4) * max(0, 1 - glow * 2))
                 // White on white needs an edge.
                 if style == .macBookWhite { mark.foregroundStyle(.black.opacity(0.3)).blur(radius: height * 0.035) }
-                mark.foregroundStyle(.white).blur(radius: height * 0.16).opacity(isLit ? 0.85 : 0)
-                mark.foregroundStyle(.white).opacity(isLit ? 1 : 0)
+                mark.foregroundStyle(.white).blur(radius: height * 0.16).opacity(glow * 0.85)
+                mark.foregroundStyle(.white).opacity(glow)
             }
         case .plain(let colour):
             mark.foregroundStyle(LinearGradient(colors: [colour, colour.mix(with: .black, by: 0.1)], startPoint: .top, endPoint: .bottom))

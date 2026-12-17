@@ -272,7 +272,7 @@ private struct LidPreview: UIViewRepresentable {
 /// the right way up whenever the phone stands like a laptop, whichever way iOS has turned the screen.
 private struct TurnedLid: View {
     let style: Preferences.LidStyle
-    let isLit: Bool
+    let glow: Double
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var orientation = UIInterfaceOrientation.unknown
 
@@ -282,7 +282,7 @@ private struct TurnedLid: View {
             let turns = quarterTurns(size)
             let isSideways = turns % 2 == 1
             ZStack {
-                LidArt(style: style, isLit: isLit)
+                LidArt(style: style, glow: glow)
                     .id(style)
                     .transition(.opacity)
             }
@@ -338,13 +338,13 @@ struct LidView: View {
     let lid: MacLid
     let preferences: Preferences
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @State private var isLit = false
+    @State private var glow = 0.0
 
     var body: some View {
-        TurnedLid(style: preferences.values.macLidColour, isLit: isLit)
+        TurnedLid(style: preferences.values.macLidColour, glow: glow)
             .onAppear {
                 lid.isShowing = true
-                withAnimation(reduceMotion ? nil : .easeInOut(duration: 1.2).delay(0.25)) { isLit = true }
+                withAnimation(reduceMotion ? nil : .easeInOut(duration: 1.2).delay(0.25)) { glow = 1 }
             }
             .onDisappear { lid.isShowing = false }
     }
@@ -375,14 +375,40 @@ private final class LidWindow {
     }
 }
 
-/// The lid while the phone is closed. Like a closed laptop's, it does nothing.
+/// The lid while the phone is closed. Like a closed laptop's, it does nothing, and its logo is dark. While the
+/// phone charges, the logo breathes slowly, like the sleep light on older Macs.
 private struct ClosedLid: View {
     let preferences: Preferences
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @State private var isCharging = false
+    @State private var glow = 0.0
 
     var body: some View {
-        TurnedLid(style: preferences.values.macLidColour, isLit: true)
+        TurnedLid(style: preferences.values.macLidColour, glow: glow)
             .accessibilityElement()
             .accessibilityLabel("Mac lid. Open your iPhone to use Reach.")
+            .onAppear {
+                UIDevice.current.isBatteryMonitoringEnabled = true
+                checkPower()
+            }
+            .onDisappear { UIDevice.current.isBatteryMonitoringEnabled = false }
+            .onReceive(NotificationCenter.default.publisher(for: UIDevice.batteryStateDidChangeNotification)
+                .receive(on: DispatchQueue.main)) { _ in checkPower() }
+            .task(id: isCharging) { await breathe() }
+    }
+
+    private func checkPower() { isCharging = UIDevice.current.batteryState == .charging }
+
+    private func breathe() async {
+        guard isCharging else { return withAnimation(.easeOut(duration: 0.8)) { glow = 0 } }
+        guard !reduceMotion else { return glow = 0.7 }
+        let breath = 2.4
+        var isRising = true
+        while !Task.isCancelled {
+            withAnimation(.easeInOut(duration: breath)) { glow = isRising ? 1 : 0.5 }
+            isRising.toggle()
+            try? await Task.sleep(for: .seconds(breath))
+        }
     }
 }
 
@@ -416,7 +442,7 @@ struct MacLidSettings: View {
                 Text("""
                 Fold your iPhone like a laptop and its outer screen looks like the lid of a Mac. iOS only allows this while a camera is on, so you’ll see the green dot and it uses more battery. Nothing is recorded or sent.
 
-                Close it and the lid stays, with no camera. Like a laptop, it can’t be used until you open it, unless you turn on Use Reach When Closed.
+                Close it and the lid stays, with no camera. A logo that lights up goes dark, and pulses while your iPhone is charging. Like a laptop, it can’t be used until you open it, unless you turn on Use Reach When Closed.
                 """)
             }
         }
