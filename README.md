@@ -7,7 +7,9 @@ There are two apps:
 - **Reach**, for iPhone and iPad (iOS 26 or later), with widgets, controls, Siri actions and a share sheet extension.
 - **Reach Companion**, for the Mac. It lives in the menu bar and shares the screen.
 
-I made it for myself. It's free, and it comes as it is.
+I made it for myself. It's free, and it comes as it is. There's more about it, and the other apps I make, at [hefferapps.com/reach](https://www.hefferapps.com/reach).
+
+![An iPhone Duo folded like a laptop, with a Mac's screen on the upright half and a Mac keyboard on the flat half](docs/folded.webp)
 
 ## Getting it
 
@@ -24,6 +26,10 @@ I made it for myself. It's free, and it comes as it is.
 - **Sound both ways:** hear the Mac, dictate to it, or let Mac apps use the phone as a microphone.
 - **Copy and paste** between the two, and send photos, videos and files to the Mac.
 - **Lock, unlock with Face ID, sleep and wake**, from the app, widgets, Control Center or Siri.
+
+![Reach on an iPhone with the trackpad, the list of Mac apps, and an open iPhone Duo in landscape](docs/iphone.webp)
+
+The pictures show a made-up desktop.
 
 ### On iPhone Duo
 
