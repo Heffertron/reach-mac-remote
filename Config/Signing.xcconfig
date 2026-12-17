@@ -1,0 +1,13 @@
+// Whose Apple account signs Reach. To build it yourself, change the first two lines.
+
+// Your team ID: developer.apple.com/account, or the certificate's details in Keychain Access.
+REACH_TEAM =
+
+// Any identifier nobody else is using, such as com.yourname.reach.
+REACH_ID = com.example.reach
+
+// The certificate for the Mac app. With "Developer ID Application" instead, it can run on other people's Macs.
+REACH_MAC_SIGNING = Apple Development
+
+// Your own values can go in this file instead, which git ignores.
+#include? "Signing.local.xcconfig"

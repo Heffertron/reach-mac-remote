@@ -1,0 +1,918 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		6827A7D8D2AD8664C22C0D14 = {
+			isa = PBXBuildFile;
+			fileRef = B86420F0DE91EF978CFA549E;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		8331C6811D56703FAE2B3C83 = {
+			isa = PBXBuildFile;
+			fileRef = 4AC9BECEF6C39BC9131332B6;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+					CodeSignOnCopy,
+				);
+			};
+		};
+		B2977446F8DEB800384F92E6 = {
+			isa = PBXBuildFile;
+			fileRef = 5E3D287B59E21487E9B0876D;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		8DAA468F5819B25E25DD0DBB = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 90883315E0A3D25E1F399FDC;
+			proxyType = 1;
+			remoteGlobalIDString = DE06A683A03C938379CE9473;
+			remoteInfo = ReachShare;
+		};
+		DFCF4F93BB0863C8CCD946DA = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 90883315E0A3D25E1F399FDC;
+			proxyType = 1;
+			remoteGlobalIDString = 9A2EEC6C438C2772F4E93B7E;
+			remoteInfo = ReachWidgets;
+		};
+		FFE85D07D544706F0CF52B77 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 90883315E0A3D25E1F399FDC;
+			proxyType = 1;
+			remoteGlobalIDString = 2674E548AA50FDD6B4F596AD;
+			remoteInfo = ReachMicrophone;
+		};
+		BA66155328ACB12578DE6E79 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				6827A7D8D2AD8664C22C0D14,
+				B2977446F8DEB800384F92E6,
+			);
+			name = Embed;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F624E19E30B511EC3A1C1876 = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+				8331C6811D56703FAE2B3C83,
+			);
+			name = Embed;
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5160C0F1A9E54B7D8E2F3A61 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.xcconfig;
+			path = Signing.xcconfig;
+			sourceTree = "<group>";
+		};
+		3582284AD9E846E12783E895 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Companion-Info.plist";
+			sourceTree = "<group>";
+		};
+		4AC9BECEF6C39BC9131332B6 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.cfbundle;
+			includeInIndex = 0;
+			path = ReachMicrophone.driver;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		5E3D287B59E21487E9B0876D = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = ReachShare.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		5FB90F17D50B56E94508EC9A = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Microphone-Info.plist";
+			sourceTree = "<group>";
+		};
+		9CF9976FE05F2F13F285BDA4 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Phone-Info.plist";
+			sourceTree = "<group>";
+		};
+		AE732CD820CE00E84CE94E68 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = "Reach Companion.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		B6EB23DDE30D962F9BE9620C = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Share-Info.plist";
+			sourceTree = "<group>";
+		};
+		B86420F0DE91EF978CFA549E = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = ReachWidgetsExtension.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		C4E2EA7D35942E1E13D0C42D = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.entitlements;
+			path = Phone.entitlements;
+			sourceTree = "<group>";
+		};
+		C7DFD8118498463DC7D28F07 = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Reach.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		F0514780EB0AC7821712BDC5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = "Widgets-Info.plist";
+			sourceTree = "<group>";
+		};
+		26B6633688B05803DB65053F = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		4535F7D3254F4B921556917C = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Phone;
+			sourceTree = "<group>";
+		};
+		4B673403E55A39A201300D9C = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Share;
+			sourceTree = "<group>";
+		};
+		A623272B63F246693F4A4E5D = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Companion;
+			sourceTree = "<group>";
+		};
+		B9DB2B69C315D904FC955B8E = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		CC0FB1A0E35FE00BF7B70A17 = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PhoneShared;
+			sourceTree = "<group>";
+		};
+		F08746F6C23D3F069BF871EA = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Microphone;
+			sourceTree = "<group>";
+		};
+		53D84AC74A9FA21C9EFC0216 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88E52989BC00B771665C75E7 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4B6E6813F744CC0234638BE = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1E21F7D1BE68994B04E3B12 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0284D91BB74B13933C99F51 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		083235AD2F237171CDEC2407 = {
+			isa = PBXGroup;
+			children = (
+				26B6633688B05803DB65053F,
+				CC0FB1A0E35FE00BF7B70A17,
+				4535F7D3254F4B921556917C,
+				B9DB2B69C315D904FC955B8E,
+				4B673403E55A39A201300D9C,
+				A623272B63F246693F4A4E5D,
+				F08746F6C23D3F069BF871EA,
+				EB3E870AC601184B797D90EE,
+				1FA362B31BA5F7ACE99AEFCF,
+			);
+			sourceTree = "<group>";
+		};
+		1FA362B31BA5F7ACE99AEFCF = {
+			isa = PBXGroup;
+			children = (
+				C7DFD8118498463DC7D28F07,
+				B86420F0DE91EF978CFA549E,
+				5E3D287B59E21487E9B0876D,
+				AE732CD820CE00E84CE94E68,
+				4AC9BECEF6C39BC9131332B6,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EB3E870AC601184B797D90EE = {
+			isa = PBXGroup;
+			children = (
+				5160C0F1A9E54B7D8E2F3A61,
+				3582284AD9E846E12783E895,
+				5FB90F17D50B56E94508EC9A,
+				9CF9976FE05F2F13F285BDA4,
+				C4E2EA7D35942E1E13D0C42D,
+				B6EB23DDE30D962F9BE9620C,
+				F0514780EB0AC7821712BDC5,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		2674E548AA50FDD6B4F596AD = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 34C04B3D794FC478CA48C95C;
+			buildPhases = (
+				1E57BB9BA1AF40DFD42B2A20,
+				88E52989BC00B771665C75E7,
+				8240EEE927FDAE436C4D76AF,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F08746F6C23D3F069BF871EA,
+			);
+			name = ReachMicrophone;
+			productName = ReachMicrophone;
+			productReference = 4AC9BECEF6C39BC9131332B6;
+			productType = "com.apple.product-type.bundle";
+		};
+		2F8EECD0053BA8D9AD50EA74 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CCD070DFB8FC281DC4499AE;
+			buildPhases = (
+				CF4416605DD3F088EC1E09E3,
+				C1E21F7D1BE68994B04E3B12,
+				137994C15C63102E85A9783A,
+				F624E19E30B511EC3A1C1876,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5EEC5C9345D8F9A8864E1846,
+			);
+			fileSystemSynchronizedGroups = (
+				26B6633688B05803DB65053F,
+				A623272B63F246693F4A4E5D,
+			);
+			name = "Reach Companion";
+			productName = "Reach Companion";
+			productReference = AE732CD820CE00E84CE94E68;
+			productType = "com.apple.product-type.application";
+		};
+		9A2EEC6C438C2772F4E93B7E = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A88779857B774FF754B6F1F8;
+			buildPhases = (
+				AD7B3ED51162E2EA9294961E,
+				B4B6E6813F744CC0234638BE,
+				8FA34599C56AD9EB97284B12,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				26B6633688B05803DB65053F,
+				CC0FB1A0E35FE00BF7B70A17,
+				B9DB2B69C315D904FC955B8E,
+			);
+			name = ReachWidgets;
+			productName = ReachWidgets;
+			productReference = B86420F0DE91EF978CFA549E;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A10D09BD8FACBCC97990D156 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2F776043DC3C9636916247CC;
+			buildPhases = (
+				EEF8315C0AD95058D2109709,
+				53D84AC74A9FA21C9EFC0216,
+				46C44F26B6A909A7461E77F1,
+				BA66155328ACB12578DE6E79,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				1ABB2F7260A38333DF11E04E,
+				75FC315A32CC8095348F4B36,
+			);
+			fileSystemSynchronizedGroups = (
+				26B6633688B05803DB65053F,
+				CC0FB1A0E35FE00BF7B70A17,
+				4535F7D3254F4B921556917C,
+			);
+			name = Reach;
+			productName = Reach;
+			productReference = C7DFD8118498463DC7D28F07;
+			productType = "com.apple.product-type.application";
+		};
+		DE06A683A03C938379CE9473 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E2DD097E04920746346B917;
+			buildPhases = (
+				34FF0B164921B6863F78CBB6,
+				E0284D91BB74B13933C99F51,
+				7E2FF24596D0183E34A35B46,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				26B6633688B05803DB65053F,
+				CC0FB1A0E35FE00BF7B70A17,
+				4B673403E55A39A201300D9C,
+			);
+			name = ReachShare;
+			productName = ReachShare;
+			productReference = 5E3D287B59E21487E9B0876D;
+			productType = "com.apple.product-type.app-extension";
+		};
+		90883315E0A3D25E1F399FDC = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = 00AB8E73A62502405F125E8F;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 083235AD2F237171CDEC2407;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 1FA362B31BA5F7ACE99AEFCF;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10D09BD8FACBCC97990D156,
+				9A2EEC6C438C2772F4E93B7E,
+				DE06A683A03C938379CE9473,
+				2F8EECD0053BA8D9AD50EA74,
+				2674E548AA50FDD6B4F596AD,
+			);
+		};
+		137994C15C63102E85A9783A = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46C44F26B6A909A7461E77F1 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E2FF24596D0183E34A35B46 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8240EEE927FDAE436C4D76AF = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FA34599C56AD9EB97284B12 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1E57BB9BA1AF40DFD42B2A20 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34FF0B164921B6863F78CBB6 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD7B3ED51162E2EA9294961E = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF4416605DD3F088EC1E09E3 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EEF8315C0AD95058D2109709 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		1ABB2F7260A38333DF11E04E = {
+			isa = PBXTargetDependency;
+			target = 9A2EEC6C438C2772F4E93B7E;
+			targetProxy = DFCF4F93BB0863C8CCD946DA;
+		};
+		5EEC5C9345D8F9A8864E1846 = {
+			isa = PBXTargetDependency;
+			target = 2674E548AA50FDD6B4F596AD;
+			targetProxy = FFE85D07D544706F0CF52B77;
+		};
+		75FC315A32CC8095348F4B36 = {
+			isa = PBXTargetDependency;
+			target = DE06A683A03C938379CE9473;
+			targetProxy = 8DAA468F5819B25E25DD0DBB;
+		};
+		16B066AF857FE3D3628EDAB4 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).share";
+				PRODUCT_NAME = ReachShare;
+				INFOPLIST_FILE = "Config/Share-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Send to Mac";
+			};
+			name = Debug;
+		};
+		1D2081EAA26C4501BC78A4F8 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "$(REACH_MAC_SIGNING)";
+				ENABLE_HARDENED_RUNTIME = YES;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ARCHS = arm64;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).companion";
+				PRODUCT_NAME = "Reach Companion";
+				INFOPLIST_FILE = "Config/Companion-Info.plist";
+				GENERATE_INFOPLIST_FILE = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				SWIFT_OBJC_BRIDGING_HEADER = "Companion/Companion-Bridging-Header.h";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Files you send from your phone go in Downloads › Reach.";
+			};
+			name = Release;
+		};
+		22E5F5A7FCFECE1862A3FE25 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "$(REACH_MAC_SIGNING)";
+				ENABLE_HARDENED_RUNTIME = YES;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ARCHS = arm64;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).microphone.driver";
+				PRODUCT_NAME = ReachMicrophone;
+				INFOPLIST_FILE = "Config/Microphone-Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				WRAPPER_EXTENSION = driver;
+				SKIP_INSTALL = YES;
+				OTHER_LDFLAGS = (
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreAudio,
+				);
+			};
+			name = Debug;
+		};
+		37D4119A74EA73BAF665E4E3 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).share";
+				PRODUCT_NAME = ReachShare;
+				INFOPLIST_FILE = "Config/Share-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Send to Mac";
+			};
+			name = Release;
+		};
+		883B1CFFD4188230B61841B4 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5160C0F1A9E54B7D8E2F3A61;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		88720B9776D7107B71377B09 = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5160C0F1A9E54B7D8E2F3A61;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A66A2FEAB0EAE1B83EEE9867 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).widgets";
+				PRODUCT_NAME = ReachWidgetsExtension;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reach;
+			};
+			name = Debug;
+		};
+		B2B7F01DBB7C09F54490F346 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID)";
+				PRODUCT_NAME = Reach;
+				INFOPLIST_FILE = "Config/Phone-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "To scan your Mac’s pairing code, to take photos and videos you send to your Mac, and because iOS only lets Reach draw a Mac’s lid on the outer screen while a camera is on.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "For dictation, and so your Mac can use this device as its microphone.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "To turn what you say into typing on your Mac. It happens on this device.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "To unlock your Mac, and to open Reach if you ask it to.";
+			};
+			name = Release;
+		};
+		B55A01481456E015B82F0E64 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "$(REACH_MAC_SIGNING)";
+				ENABLE_HARDENED_RUNTIME = YES;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ARCHS = arm64;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).microphone.driver";
+				PRODUCT_NAME = ReachMicrophone;
+				INFOPLIST_FILE = "Config/Microphone-Info.plist";
+				GENERATE_INFOPLIST_FILE = NO;
+				WRAPPER_EXTENSION = driver;
+				SKIP_INSTALL = YES;
+				OTHER_LDFLAGS = (
+					"-framework",
+					CoreFoundation,
+					"-framework",
+					CoreAudio,
+				);
+			};
+			name = Release;
+		};
+		E92422AEE95F90BA26729365 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID)";
+				PRODUCT_NAME = Reach;
+				INFOPLIST_FILE = "Config/Phone-Info.plist";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIStatusBarStyle = UIStatusBarStyleLightContent;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "To scan your Mac’s pairing code, to take photos and videos you send to your Mac, and because iOS only lets Reach draw a Mac’s lid on the outer screen while a camera is on.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "For dictation, and so your Mac can use this device as its microphone.";
+				INFOPLIST_KEY_NSSpeechRecognitionUsageDescription = "To turn what you say into typing on your Mac. It happens on this device.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "To unlock your Mac, and to open Reach if you ask it to.";
+			};
+			name = Debug;
+		};
+		F028C4AD56776845B0901FC5 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = iphoneos;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = Config/Phone.entitlements;
+				GENERATE_INFOPLIST_FILE = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				SKIP_INSTALL = YES;
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).widgets";
+				PRODUCT_NAME = ReachWidgetsExtension;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Reach;
+			};
+			name = Release;
+		};
+		FC99B2BC4397FD3B7A6667A7 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = 1.0;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "$(REACH_TEAM)";
+				SWIFT_VERSION = 5.0;
+				SDKROOT = macosx;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				CODE_SIGN_STYLE = Manual;
+				CODE_SIGN_IDENTITY = "$(REACH_MAC_SIGNING)";
+				ENABLE_HARDENED_RUNTIME = YES;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				ARCHS = arm64;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(REACH_ID).companion";
+				PRODUCT_NAME = "Reach Companion";
+				INFOPLIST_FILE = "Config/Companion-Info.plist";
+				GENERATE_INFOPLIST_FILE = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				SWIFT_OBJC_BRIDGING_HEADER = "Companion/Companion-Bridging-Header.h";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				ENABLE_APP_SANDBOX = NO;
+				INFOPLIST_KEY_NSDownloadsFolderUsageDescription = "Files you send from your phone go in Downloads › Reach.";
+			};
+			name = Debug;
+		};
+		00AB8E73A62502405F125E8F = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				883B1CFFD4188230B61841B4,
+				88720B9776D7107B71377B09,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2F776043DC3C9636916247CC = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E92422AEE95F90BA26729365,
+				B2B7F01DBB7C09F54490F346,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		34C04B3D794FC478CA48C95C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				22E5F5A7FCFECE1862A3FE25,
+				B55A01481456E015B82F0E64,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3E2DD097E04920746346B917 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				16B066AF857FE3D3628EDAB4,
+				37D4119A74EA73BAF665E4E3,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CCD070DFB8FC281DC4499AE = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FC99B2BC4397FD3B7A6667A7,
+				1D2081EAA26C4501BC78A4F8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A88779857B774FF754B6F1F8 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A66A2FEAB0EAE1B83EEE9867,
+				F028C4AD56776845B0901FC5,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 90883315E0A3D25E1F399FDC;
+}

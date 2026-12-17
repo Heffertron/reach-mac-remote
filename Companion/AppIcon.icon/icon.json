@@ -1,0 +1,59 @@
+{
+  "fill": {
+    "linear-gradient": [
+      "srgb:0.06300,0.23500,0.25500,1.00000",
+      "srgb:0.02700,0.07800,0.10200,1.00000"
+    ],
+    "orientation": {
+      "start": {
+        "x": 0.5,
+        "y": 0
+      },
+      "stop": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "groups": [
+    {
+      "name": "Pointer",
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "pointer.svg",
+          "name": "pointer"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0.5
+      }
+    },
+    {
+      "name": "Screen",
+      "layers": [
+        {
+          "glass": true,
+          "image-name": "screen.svg",
+          "name": "screen"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.4
+      },
+      "translucency": {
+        "enabled": true,
+        "value": 0.3
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
