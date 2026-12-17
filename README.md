@@ -27,9 +27,9 @@ I made it for myself. It's free, and it comes as it is. There's more about it, a
 - **Copy and paste** between the two, and send photos, videos and files to the Mac.
 - **Lock, unlock with Face ID, sleep and wake**, from the app, widgets, Control Center or Siri.
 
-![Three things you can do in Reach: opening an app from a list of Mac apps, searching the menus of the app in front and choosing larger text for the Mac's desktop](docs/controls.webp)
+![Reach on three open iPhone Duos: opening an app from a list of Mac apps, searching the menus of the app in front and choosing larger text for the Mac's desktop](docs/controls.webp)
 
-![Reach's trackpad, its list of Mac apps, and Reach on an open iPhone Duo in landscape](docs/iphone.webp)
+![Two open iPhone Duos, one upright and one on its side, each showing a Mac's screen above a trackpad](docs/open.webp)
 
 ### Folding it
 
