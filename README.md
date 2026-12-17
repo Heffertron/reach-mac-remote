@@ -27,16 +27,28 @@ I made it for myself. It's free, and it comes as it is. There's more about it, a
 - **Copy and paste** between the two, and send photos, videos and files to the Mac.
 - **Lock, unlock with Face ID, sleep and wake**, from the app, widgets, Control Center or Siri.
 
+![Reach on three iPhones: opening an app from a list of Mac apps, searching the menus of the app in front, and choosing larger text for the Mac's desktop](docs/controls.webp)
+
 ![Reach on an iPhone with the trackpad, the list of Mac apps, and an open iPhone Duo in landscape](docs/iphone.webp)
 
 ### On iPhone Duo
 
-Reach follows the fold: half-folded, the Mac is on the upright half and the controls are on the flat one. The outer screen can also look like the lid of a Mac, with 21 to choose from, going back to 1992.
+Reach follows the fold: half-folded, the Mac is on the upright half and the controls are on the flat one.
+
+![Two iPhone Duos folded like laptops. One shows its outer screen as a silver Mac lid, and the other shows a Mac's screen above a Mac keyboard](docs/front-back.webp)
+
+The outer screen can also look like the lid of a Mac, with 21 to choose from, going back to 1992.
+
+![An iPhone Duo folded like a laptop, seen from behind. Its outer screen looks like a silver Mac lid with a glowing Apple logo](docs/lid.webp)
+
+![The 21 lids: Silver, Space Black, Midnight, Starlight, Sky Blue, Blush, Citrus, Indigo, Space Grey, Gold, Rose Gold, iBook Tangerine, iBook Blueberry, iBook Graphite, iBook Indigo, iBook Key Lime, PowerBook Duo, PowerBook G3, PowerBook G4, White MacBook and Black MacBook](docs/lids.webp)
 
 The lid shows in two ways, both on by default and both needing iOS 27.1:
 
 - **Folded like a laptop.** iOS only lets an app use both screens while a camera is running, so Reach runs a rear one at a low rate and throws every frame away.
 - **Closed.** Reach moves to the outer screen by itself, so this needs no camera. A logo that lights up goes dark, and pulses while the phone is charging. Like a closed laptop, it can't be used until it's opened: the video pauses and the phone can lock as usual. **Settings › iPhone Duo › Use Reach When Closed** shows Reach's controls there instead.
+
+![Two closed iPhone Duos with silver lids. The logo is dark on one, and lit on the other while it charges](docs/closed.webp)
 
 ## Setting up
 
@@ -105,4 +117,4 @@ You can use, copy and change Reach for anything that isn't commercial, under the
 
 This repo is read-only: I'm not taking pull requests or issues, but you're welcome to make your own version.
 
-Reach isn't made, approved or supported by Apple or Tailscale. Apple, Mac, iPhone and iPad are trademarks of Apple Inc.
+Reach isn't made, approved or supported by Apple or Tailscale. Apple, the Apple logo, Mac, iPhone and iPad are trademarks of Apple Inc.
