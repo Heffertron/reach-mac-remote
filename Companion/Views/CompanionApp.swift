@@ -45,6 +45,8 @@ private struct CompanionMenu: View {
             openWindow(id: "main")
             NSApp.activate(ignoringOtherApps: true)
         }
+        SwiftUI.Link("Leave a Tip…", destination: TipJar.url)
+        Divider()
         Button("Quit Reach Companion") { NSApp.terminate(nil) }
             .keyboardShortcut("q")
     }

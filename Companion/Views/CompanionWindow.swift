@@ -322,6 +322,13 @@ private struct GeneralPane: View {
                 LabeledContent("This Mac", value: MacInfo.name)
                 LabeledContent("Version", value: MacInfo.version)
             }
+            Section {
+                HStack {
+                    Text(TipJar.thanks).foregroundStyle(.secondary)
+                    Spacer()
+                    SwiftUI.Link("Leave a Tip…", destination: TipJar.url).buttonStyle(.bordered)
+                }
+            }
         }
         .onAppear { opensAtLogin = model.opensAtLogin }
     }

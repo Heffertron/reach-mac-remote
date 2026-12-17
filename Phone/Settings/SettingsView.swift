@@ -47,6 +47,11 @@ struct SettingsView: View {
                 Toggle("Ask for \(UnlockStore.biometryName) to Open Reach", isOn: $preferences.values.appLock)
             } header: { Text("Privacy") }
             Section { NavigationLink { GesturesView() } label: { Label("Gestures", systemImage: "hand.draw") } }
+            Section {
+                SwiftUI.Link(destination: TipJar.url) { Label("Leave a Tip", systemImage: "heart") }
+            } footer: {
+                Text(TipJar.thanks)
+            }
         }
         .navigationTitle("Settings")
         .navigationBarTitleDisplayMode(.inline)
