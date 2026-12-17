@@ -21,7 +21,8 @@ struct LidArt: View {
     }
 
     private func logo(_ size: CGSize) -> some View {
-        LidLogo(style: style, height: size.height * style.logoHeight, glow: glow)
+        // An even number of points, so its edges land on whole pixels and stay sharp.
+        LidLogo(style: style, height: max(2, (size.height * style.logoHeight / 2).rounded() * 2), glow: glow)
             .rotationEffect(.degrees(style.logoIsUpsideDown ? 180 : 0))
     }
 
@@ -130,9 +131,9 @@ private struct LidLogo: View {
         case .lit:
             ZStack {
                 // Gone by half brightness, or a dim logo would be the same grey as the lid and disappear.
-                mark.foregroundStyle(.black).opacity((style == .macBookWhite ? 0.08 : 0.4) * max(0, 1 - glow * 2))
-                // White on white needs an edge.
-                if style == .macBookWhite { mark.foregroundStyle(.black.opacity(0.3)).blur(radius: height * 0.035) }
+                mark.foregroundStyle(.black).opacity((style == .macBookWhite ? 0.3 : 0.4) * max(0, 1 - glow * 2))
+                // Lit, white on white needs an edge. Dark, that edge would only make it look out of focus.
+                if style == .macBookWhite { mark.foregroundStyle(.black).blur(radius: height * 0.035).opacity(0.3 * min(1, glow * 2)) }
                 mark.foregroundStyle(.white).blur(radius: height * 0.16).opacity(glow * 0.85)
                 mark.foregroundStyle(.white).opacity(glow)
             }
