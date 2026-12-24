@@ -1,4 +1,3 @@
-import GameController
 import SwiftUI
 
 /// The Mac on top, a toolbar, and a trackpad or keyboard below. Or beside, or on the other half of the fold.
@@ -64,11 +63,6 @@ struct WorkspaceView: View {
                   let window = workspace.screen?.window else { return }
             let local = window.convert(frame, from: window.screen.coordinateSpace)
             keyboardHeight = max(0, window.bounds.maxY - local.minY)
-        }
-        .onChange(of: session.typingChecks) {
-            // A real keyboard is already under their hands.
-            guard preferences.values.autoKeyboard, GCKeyboard.coalesced == nil else { return }
-            workspace.macIsTyping(session.isTypingOnMac, style: preferences.values.keyboardStyle)
         }
         .onChange(of: session.phase) { _, phase in
             if phase == .connected, workspace.unlockWhenConnected {

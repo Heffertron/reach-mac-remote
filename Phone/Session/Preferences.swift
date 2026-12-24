@@ -52,7 +52,6 @@ final class Preferences {
         var usesReachClosed = false
         // Keyboard
         var keyboardStyle = KeyboardStyle.mac
-        var autoKeyboard = true
         var autocorrect = true
         var physicalKeyboard = true
         var useMouse = false

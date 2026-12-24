@@ -22,8 +22,6 @@ final class WorkspaceModel {
     var confirmsSleep = false
     var unlockWhenConnected = false
     @ObservationIgnored weak var screen: MacScreenUIView?
-    /// The keyboard came up by itself, so it can go away by itself.
-    @ObservationIgnored private var openedByMac = false
 
     var shownPanel: ControlPanel { isFullScreen ? .none : panel }
     var isKeyboardUp: Bool { panel != .trackpad }
@@ -33,25 +31,14 @@ final class WorkspaceModel {
         isDragLocked = locked
     }
 
+    /// Only for a tap on a keyboard button. Nothing that happens on the Mac may put the trackpad away.
     func showKeyboard(_ style: Preferences.KeyboardStyle) {
-        openedByMac = false
         panel = style == .mac ? .macKeyboard : .phoneKeyboard
     }
 
     func showTrackpad() {
-        openedByMac = false
         panel = .trackpad
     }
 
     func toggleKeyboard(_ style: Preferences.KeyboardStyle) { isKeyboardUp ? showTrackpad() : showKeyboard(style) }
-
-    /// A text field was clicked on the Mac, or something that isn't one.
-    func macIsTyping(_ typing: Bool, style: Preferences.KeyboardStyle) {
-        if typing, panel == .trackpad, !isFullScreen {
-            showKeyboard(style)
-            openedByMac = true
-        } else if !typing, openedByMac {
-            showTrackpad()
-        }
-    }
 }

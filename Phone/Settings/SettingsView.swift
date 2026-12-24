@@ -27,7 +27,6 @@ struct SettingsView: View {
                     Text("Mac").tag(Preferences.KeyboardStyle.mac)
                     Text("iOS").tag(Preferences.KeyboardStyle.phone)
                 }
-                Toggle("Open When I Click a Text Field", isOn: $preferences.values.autoKeyboard)
                 Toggle("Auto-Correct on the iOS Keyboard", isOn: $preferences.values.autocorrect)
             } header: { Text("Keyboard") }
             Section {

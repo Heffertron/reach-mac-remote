@@ -33,8 +33,6 @@ final class MacSession {
     private(set) var frontApp: FrontApp?
     private(set) var apps: [MacApp] = []
     private(set) var menu: [MenuCommand]?
-    private(set) var isTypingOnMac = false
-    private(set) var typingChecks = 0
     private(set) var roundTrip: Double?
     private(set) var videoSize: CGSize?
     private(set) var unlocking = false
@@ -350,9 +348,9 @@ final class MacSession {
         case .apps(let apps):
             self.apps = apps
             cache(apps)
-        case .textFocus(let typing):
-            isTypingOnMac = typing
-            typingChecks += 1
+        case .textFocus:
+            // The Mac still says when a text field is clicked. The keyboard only opens from its button.
+            break
         case .clipboard(let item):
             receive(item)
         case .pong(let sent):

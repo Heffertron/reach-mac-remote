@@ -21,7 +21,7 @@ I made it for myself. It's free, and it comes as it is. There's more about it, a
 
 - **Mirrors the Mac's screen**, at the Mac's own resolution or reshaped to fill the iPhone Duo with bigger text. It can also add an extra display just for the iPhone Duo.
 - **Trackpad and gestures**, or tap right on the picture.
-- **A full Mac keyboard**, in the Mac's own layout, or the iOS one. It opens by itself when you click in a text field.
+- **A full Mac keyboard**, in the Mac's own layout, or the iOS one. It opens when you tap the keyboard button.
 - **A toolbar** with a Mac Apps shortcut, buttons for the app in front, and any shortcut or menu command you add.
 - **Sound both ways:** hear the Mac, dictate to it, or let Mac apps use the iPhone Duo as a microphone.
 - **Copy and paste** between the two, and send photos, videos and files to the Mac.
