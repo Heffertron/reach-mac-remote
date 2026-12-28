@@ -71,6 +71,9 @@ final class HostServer {
     private func listen(on port: NWEndpoint.Port) {
         let parameters = Link.parameters(key: key)
         parameters.allowLocalEndpointReuse = true
+        // IPv4 only. Network framework's default, IPv4 and IPv6 on one listener, never receives connections
+        // that arrive through Tailscale. Every address Reach gives the phone is IPv4, and Bonjour falls back to it.
+        (parameters.defaultProtocolStack.internetProtocol as? NWProtocolIP.Options)?.version = .v4
         guard let listener = try? NWListener(using: parameters, on: port) else {
             state = .failed("Reach couldn’t open a port on this Mac.")
             return
